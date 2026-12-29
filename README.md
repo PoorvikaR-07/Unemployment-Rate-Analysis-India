@@ -4,6 +4,9 @@ An interactive data analytics project that explores unemployment patterns in Ind
 
 The project uses Python for data cleaning, statistical analysis and machine learning, with an interactive Streamlit dashboard for visualising unemployment trends across states, sectors, genders and age groups.
 
+## Live Dashboard
+
+[Click here to explore the Unemployment Rate Analysis Dashboard](https://unemployment-rate-analysis-india.streamlit.app/)
 ## Project Objectives
 
 - Analyse historical unemployment trends in India.
